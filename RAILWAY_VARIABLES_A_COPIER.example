@@ -1,0 +1,102 @@
+# ═══════════════════════════════════════════════════════════════
+# LIVRICI — Variables Railway
+# À coller dans : service Livrici → Variables → Raw Editor
+# Ne jamais enregistrer les vraies clés dans GitHub.
+# ═══════════════════════════════════════════════════════════════
+
+# OBLIGATOIRES
+DATABASE_URL=
+# Contournement Railpack uniquement si le build réclame « secret postgresql »
+postgresql=
+NODE_ENV=production
+CLIENT_ORIGIN=https://www.livrici.com
+JWT_SECRET=CHANGE_ME_WITH_AT_LEAST_64_RANDOM_CHARACTERS
+JWT_EXPIRES_IN=7d
+COOKIE_SECURE=true
+TIME_ZONE=Europe/Paris
+MIGRATE_MAX_ATTEMPTS=5
+
+# VERROU DE SORTIE OFFICIELLE
+# Laisser false pendant la préparation. Mettre true seulement après avoir rempli
+# Stripe, le webhook, SMTP et toutes les informations légales ci-dessous.
+OFFICIAL_RELEASE=false
+ORDER_TERMS_VERSION=2026-08-09
+VITE_ORDER_TERMS_VERSION=2026-08-09
+
+# PREMIER COMPTE ADMIN — créé automatiquement au prochain déploiement
+ADMIN_EMAIL=admin@livrici.com
+ADMIN_PASSWORD=CHANGE_ME_ADMIN_PASSWORD
+SEED_DEMO=false
+
+# GOOGLE — connexion et inscription des clients
+# Crée un « ID client OAuth 2.0 / Application Web » dans Google Cloud.
+GOOGLE_CLIENT_ID=
+
+# FICHIERS — monter idéalement un volume Railway sur /data
+UPLOAD_DIR=/data/uploads
+
+# STRIPE — optionnel tant que le paiement en ligne n'est pas activé
+STRIPE_SECRET_KEY=
+STRIPE_PUBLISHABLE_KEY=
+STRIPE_WEBHOOK_SECRET=
+STRIPE_CONNECT_WEBHOOK_SECRET=
+
+# EMAIL — optionnel, requis pour les confirmations et notifications automatiques
+SMTP_HOST=
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=
+SMTP_PASS=
+MAIL_FROM=Livrici <no-reply@livrici.com>
+EMAIL_TEST_TO=admin@livrici.com
+
+# NOTIFICATIONS PUSH — optionnel
+VAPID_PUBLIC_KEY=
+VAPID_PRIVATE_KEY=
+VAPID_CONTACT=mailto:contact@livrici.com
+
+# INFORMATIONS LÉGALES AFFICHÉES SUR LE SITE
+VITE_LEGAL_NAME=Livrici
+VITE_LEGAL_FORM=
+VITE_LEGAL_CAPITAL=
+VITE_LEGAL_SIRET=
+VITE_LEGAL_RCS=
+VITE_LEGAL_RNE=
+VITE_LEGAL_VAT=
+VITE_LEGAL_ADDRESS=
+VITE_LEGAL_PHONE=
+VITE_LEGAL_DIRECTOR=
+VITE_LEGAL_EMAIL=contact@livrici.com
+VITE_LEGAL_MEDIATOR=
+VITE_LEGAL_MEDIATOR_URL=
+# Hébergeur : valeurs Railway actuelles par défaut dans le code ; surcharge possible ici.
+VITE_LEGAL_HOST_NAME=Railway Corporation
+VITE_LEGAL_HOST_ADDRESS=548 Market St Suite 68956, San Francisco, California 94104, États-Unis
+VITE_LEGAL_HOST_PHONE=+1 415 707 7675
+
+# REVUE JURIDIQUE / RGPD — à passer à true seulement après vérification réelle
+RGPD_REGISTER_REVIEWED=false
+AIPD_GEOLOCATION_REVIEWED=false
+RAILWAY_DPA_CONFIRMED=false
+DAC7_REVIEWED=false
+DSA_STATUS_REVIEWED=false
+WITHDRAWAL_FLOW_REVIEWED=false
+EINVOICING_2026_REVIEWED=false
+PARTNER_CONTRACTS_REVIEWED=false
+LEGAL_COMPLIANCE_SIGNOFF=false
+
+# Sécurité administrateur et demandes de confidentialité
+ADMIN_2FA_REQUIRED=true
+DATA_PRIVACY_EMAIL=privacy@livrici.com
+
+# ── Trois comptes de test (création manuelle avec npm run accounts:test:create) ──
+TEST_CLIENT_NAME=Client test Livrici
+TEST_CLIENT_EMAIL=client.test@livrici.com
+TEST_CLIENT_PASSWORD=CHANGE_ME_TEST_PASSWORD
+TEST_RESTAURANT_NAME=Restaurateur test Livrici
+TEST_RESTAURANT_EMAIL=restaurant.test@livrici.com
+TEST_RESTAURANT_PASSWORD=CHANGE_ME_TEST_PASSWORD
+TEST_RESTAURANT_SLUG=buff-et
+TEST_DRIVER_NAME=Livreur test Livrici
+TEST_DRIVER_EMAIL=livreur.test@livrici.com
+TEST_DRIVER_PASSWORD=CHANGE_ME_TEST_PASSWORD

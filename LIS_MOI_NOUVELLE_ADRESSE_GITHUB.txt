@@ -1,0 +1,19 @@
+ADRESSE GITHUB MODIFIEE
+========================
+
+Le push forcé pointe maintenant vers :
+https://github.com/lechartier61-alt/Livrici.git
+
+Fichier recommandé à lancer sous Windows :
+LANCER_CORRECTION_RAILWAY_WINDOWS.bat
+
+Ou dans Git Bash :
+bash PUSH_CORRECTION_RAILWAY_GITHUB.sh
+
+Commandes Git principales :
+git remote remove origin 2>/dev/null || true
+git remote add origin https://github.com/lechartier61-alt/Livrici.git
+git push -u origin main --force-with-lease
+
+Si GitHub refuse encore et que tu veux vraiment écraser le dépôt distant :
+git push -u origin main --force

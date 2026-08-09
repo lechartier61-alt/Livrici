@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.livrici.app",
+      "sha256_cert_fingerprints": [
+        "EA:EE:65:B6:77:77:22:A7:19:50:A8:45:0A:F6:F0:98:F2:39:4E:53:E0:85:90:E7:FC:6B:71:BD:3F:8B:94:1F"
+      ]
+    }
+  }
+]

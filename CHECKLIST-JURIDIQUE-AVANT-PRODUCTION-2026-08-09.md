@@ -1,0 +1,44 @@
+# Checklist juridique Livrici avant production
+
+Ne passer aucun indicateur de revue à `true` sans avoir réellement effectué la vérification correspondante.
+
+- [ ] Forme juridique exacte renseignée
+- [ ] Capital social exact renseigné
+- [ ] SIRET exact renseigné
+- [ ] RCS exact renseigné
+- [ ] RNE exact renseigné
+- [ ] TVA intracommunautaire / mention adaptée renseignée
+- [ ] Adresse du siège exacte
+- [ ] Téléphone professionnel
+- [ ] Directeur de publication
+- [ ] E-mail support et e-mail RGPD fonctionnels
+- [ ] Médiateur de la consommation réellement désigné
+- [ ] Site du médiateur renseigné
+- [ ] CGV validées selon le modèle économique réel
+- [ ] Contrats restaurants validés
+- [ ] Contrats livreurs et assurances validés
+- [ ] Statut social/fiscal des livreurs revu par professionnel compétent
+- [ ] Registre RGPD complété et daté
+- [ ] Durées de conservation définies par traitement
+- [ ] AIPD/PIA géolocalisation : nécessité évaluée et conclusion conservée
+- [ ] DPA Railway signé/confirmé si applicable
+- [ ] Sous-traitants et transferts internationaux documentés
+- [ ] Procédure d’exercice des droits testée
+- [ ] Suppression et export de compte testés
+- [ ] Page de rétractation testée avec SMTP réel
+- [ ] Exceptions de rétractation par catégories de produits validées
+- [ ] Transparence du classement/référencement validée
+- [ ] DSA : champ d’application/exemption et obligations documentés
+- [ ] DAC7 : champ d’application et procédure déclarative validés
+- [ ] Facturation électronique 2026 préparée avec la comptabilité
+- [ ] Informations/allergènes de tous les produits validés
+- [ ] Stripe TEST : paiement réussi
+- [ ] Stripe TEST : paiement refusé
+- [ ] Stripe TEST : remboursement
+- [ ] Stripe Connect TEST : restaurant
+- [ ] Stripe Connect TEST : livreur
+- [ ] Webhook plateforme TEST
+- [ ] Webhook Connect TEST
+- [ ] SMTP réel et confirmations e-mail testés
+- [ ] `LEGAL_COMPLIANCE_SIGNOFF=true` uniquement après revue finale
+- [ ] `OFFICIAL_RELEASE=true` uniquement après tous les tests de production

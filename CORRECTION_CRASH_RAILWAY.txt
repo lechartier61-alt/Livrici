@@ -1,0 +1,71 @@
+CORRECTION DU CRASH RAILWAY
+===========================
+
+Erreur vue dans les logs Railway :
+EBUSY: resource busy or locked, rmdir '/app/node_modules/.vite'
+process "sh -c npm ci && npm run build" did not complete successfully
+
+CAUSE
+-----
+Railway/Railpack fait deja une etape install avec :
+npm ci
+
+Mais le fichier railway.toml redemandait ensuite :
+npm ci && npm run build
+
+Donc Railway lançait npm ci deux fois. Le deuxieme npm ci essayait de supprimer/recreer node_modules pendant que le cache Vite etait verrouille.
+
+CORRECTION APPLIQUEE
+--------------------
+Dans railway.toml :
+
+[build]
+buildCommand = "npm run build"
+
+Ensuite Railway fera :
+1. install : npm ci
+2. build   : npm run build
+3. deploy  : npm start
+
+COMMANDES POUR ENVOYER LA CORRECTION SUR GITHUB
+------------------------------------------------
+Depuis Git Bash, dans le dossier du projet :
+
+git add railway.toml .railwayignore CORRECTION_CRASH_RAILWAY.txt RAILWAY_DEPLOIEMENT.md GIT_BASH_ENVOI_GITHUB.txt
+git commit -m "Fix Railway build command"
+git push origin main
+
+Si ton historique local est bloque et que tu veux remplacer GitHub :
+
+git push -u origin main --force-with-lease
+
+Dernier recours seulement :
+
+git push -u origin main --force
+
+APRES LE PUSH
+-------------
+Dans le service applicatif Railway, vérifie d'abord cette référence :
+
+DATABASE_URL=${{Postgres.DATABASE_URL}}
+
+Le nom « Postgres » doit correspondre au nom réel du service PostgreSQL.
+La migration s'exécute maintenant en pre-déploiement et affiche une erreur
+détaillée si cette variable manque, au lieu de « Échec : » sans explication.
+
+Retourne ensuite sur Railway et clique Redeploy.
+
+NOUVELLE CORRECTION ETIMEDOUT — 22/07/2026
+------------------------------------------------
+Une seconde cause a été trouvée dans server/package-lock.json :
+le paquet body-parser pointait vers une adresse privée
+packages.applied-caas-gateway1.internal.api.openai.org inaccessible depuis Railway.
+
+Correction appliquée :
+- URL remplacée par https://registry.npmjs.org/body-parser/-/body-parser-1.20.6.tgz
+- postinstall remplacé par npm ci pour respecter exactement le package-lock
+- registre npm public forcé dans .npmrc et server/.npmrc
+- délais et réessais réseau augmentés
+
+Après le push, lancer un nouveau déploiement. Si nécessaire, utiliser
+« Clear build cache » puis « Redeploy » dans Railway.

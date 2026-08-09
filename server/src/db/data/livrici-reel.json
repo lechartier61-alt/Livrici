@@ -1,0 +1,1723 @@
+[
+  {
+    "name": "Chez Ali Baba - Le Snack Bosphore",
+    "slug": "chez-ali-baba",
+    "subtitle": "Kebab",
+    "rating": 4.7,
+    "ratingCount": 3,
+    "eta": "10–25 min",
+    "minOrder": 20,
+    "address": "2 Place Maurice Marchais, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1530FrCZRjcMX41SRhIEdla76yoAfO3WwrDVP",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq12B03mYgk753RYcLgTFjNqt9un4sHDdZeJXSl",
+    "schedule": {
+      "Dimanche": "Fermé",
+      "Lundi": "11:00-15:00 / 18:00-23:00",
+      "Mardi": "11:00-15:00 / 18:00-23:00",
+      "Mercredi": "11:00-15:00 / 18:00-23:00",
+      "Jeudi": "11:00-15:00 / 18:00-23:00",
+      "Vendredi": "11:00-15:00 / 18:00-23:00",
+      "Samedi": "11:00-15:00 / 18:00-23:00"
+    },
+    "categories": [
+      {
+        "name": "Menu Kebab",
+        "products": [
+          {
+            "name": "Menu galette kebab",
+            "price": 14.99,
+            "optionsCount": 3,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1LW7pTaj5NvPybYX51J8kdUxZHWzTa3ewKpsB"
+          },
+          {
+            "name": "Menu kebab",
+            "price": 15.99,
+            "optionsCount": 3,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1PRWxMg4LSg2AIlT3XcukBhisr5LJz6mEQnwq"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes 🍽️",
+        "products": [
+          {
+            "name": "Assiette kebab",
+            "price": 15.99,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1t7Tr2eq16Jh2q5AVLxYIyPswa90diEHSFRnU"
+          },
+          {
+            "name": "Assiette mixte",
+            "price": 19.99,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1xM0cCqHoZOqiUXW6KyV9mrY5fB78tIMvdu23"
+          },
+          {
+            "name": "Assiette poulet tender",
+            "price": 15.99,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1oGeiGYKxsnQNfwzL4u9ItWFiZh6aOM5JHeUT"
+          },
+          {
+            "name": "Assiette steak œuf",
+            "price": 16.99,
+            "optionsCount": 0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1xXudZ6HoZOqiUXW6KyV9mrY5fB78tIMvdu23"
+          },
+          {
+            "name": "Assiette chef Ali Baba",
+            "price": 22.99,
+            "optionsCount": 6,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1ffJ5BL6oUQdq3We2pgrTizFKDa5h9YRMm4fx"
+          }
+        ]
+      },
+      {
+        "name": "Les Burgers",
+        "products": [
+          {
+            "name": "Chef burger",
+            "price": 11.9,
+            "optionsCount": 3,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq16BMEEGXAZzdU2nPLeFsbvMEw3o7xOJ5VGTl9"
+          },
+          {
+            "name": "Double chicken burger",
+            "price": 10.9,
+            "optionsCount": 3,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq18YsX492FGMWJLy0egAY9jImqKTXNwnDoVQCE"
+          },
+          {
+            "name": "Double cheeseburger",
+            "price": 10.0,
+            "optionsCount": 3,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1AxAnwS4ovTZ23y4HxideEcQV7PYumkXFqMt0"
+          }
+        ]
+      },
+      {
+        "name": "Menus sandwichs 🥙",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Menus tacos 🌮",
+        "productsCount": 8,
+        "products": []
+      },
+      {
+        "name": "Supplements",
+        "productsCount": 1,
+        "products": []
+      },
+      {
+        "name": "Boissons 🥤",
+        "productsCount": 19,
+        "products": []
+      },
+      {
+        "name": "Sauces 🍝",
+        "productsCount": 13,
+        "products": []
+      }
+    ],
+    "note": "Suggestions du Chef: Menu galette kebab, Double cheeseburger. Livraison Gratuite (1ère commande)."
+  },
+  {
+    "name": "Le Marrakech",
+    "slug": "le-marrakech",
+    "subtitle": "Kebab · Desserts · Burger · Végétarien · Halal",
+    "eta": "10–25 min",
+    "minOrder": 20,
+    "address": "47 Rue du Maréchal Leclerc, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1W6qMJW3Kf70NbDLxwVuQtPZlzGgrhCiFEqs6",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1i3TZyC79TQf8GVk61XldrRSENJLz25Oupx3n",
+    "schedule": {
+      "Dimanche": "16:00-23:00",
+      "Lundi": "12:00-14:00 / 18:00-01:00",
+      "Mardi": "Fermé",
+      "Mercredi": "18:00-23:00",
+      "Jeudi": "12:00-14:00 / 18:00-23:00",
+      "Vendredi": "12:00-14:00 / 18:00-23:00",
+      "Samedi": "16:00-23:00"
+    },
+    "categories": [
+      {
+        "name": "PANINI 😋",
+        "products": [
+          {
+            "name": "Panini Fromage 🧀",
+            "price": 8.9,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq11UPtlaSP4IrtyUpHxNwzQM9i2b6T5oCE0LfV"
+          },
+          {
+            "name": "Panini Poulet 🍗",
+            "price": 9.8,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1t6bCuyq16Jh2q5AVLxYIyPswa90diEHSFRnU"
+          },
+          {
+            "name": "Panini Steak🥩",
+            "price": 9.8,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1NePHCsaBjR9tlxT3GYQJk6oqsmrDEc8bpZu4"
+          }
+        ]
+      },
+      {
+        "name": "NOS SANDWICHS 🥪",
+        "products": [
+          {
+            "name": "⭐️⭐️ Sandwich Kebab Classique⭐️🌯🌯",
+            "price": 11.25,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1YP1bGKAWC1o74wGTljBvAiIaFbmMNQ6J8q9D"
+          },
+          {
+            "name": "Sandwich Chicken Tikka 🍗",
+            "price": 11.6,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq16lCstJXAZzdU2nPLeFsbvMEw3o7xOJ5VGTl9"
+          },
+          {
+            "name": "Sandwich Kefta",
+            "price": 11.6,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq15aHXKhRjcMX41SRhIEdla76yoAfO3WwrDVPg"
+          },
+          {
+            "name": "Sandwich Steak 🥩",
+            "price": 11.6,
+            "optionsCount": 0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1Orw9bTCtnu5jLY7QhGi6H0NU8vDx3aoeXZP1"
+          }
+        ]
+      },
+      {
+        "name": "BURGERS 🍔",
+        "products": [
+          {
+            "name": "Burger Géant 🥩",
+            "price": 15.2,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq18PA5ZpG2FGMWJLy0egAY9jImqKTXNwnDoVQC"
+          },
+          {
+            "name": "Cheeseburger 🥩",
+            "price": 8.9,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1WKHrcp3Kf70NbDLxwVuQtPZlzGgrhCiFEqs6"
+          },
+          {
+            "name": "Burger Royal 🥩",
+            "price": 12.5,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq15FptdhRjcMX41SRhIEdla76yoAfO3WwrDVPg"
+          },
+          {
+            "name": "Country Cheeseburger 🥩",
+            "price": 11.6,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1K4KlzWyIfRsMtZBV8xlOhaLXEvAP7YD0oTU1"
+          }
+        ]
+      },
+      {
+        "name": "NOS TACOS 🌮",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "NOS WRAPS 🌯",
+        "productsCount": 2,
+        "products": []
+      },
+      {
+        "name": "Assiette 🍽️",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Desserts 🍩🍰",
+        "productsCount": 2,
+        "products": []
+      },
+      {
+        "name": "Boissons 🥤",
+        "productsCount": 8,
+        "products": []
+      },
+      {
+        "name": "Sauce 🌭",
+        "productsCount": 11,
+        "products": []
+      }
+    ],
+    "note": "Suggestion du Chef: Sandwich Kebab Classique. Livraison Gratuite (1ère commande)."
+  },
+  {
+    "name": "My Thailand",
+    "slug": "my-thailand",
+    "subtitle": "Thaï",
+    "description": "Venez savourer l'authentique street food thaïlandaise dans une ambiance conviviale à Vannes",
+    "rating": 5.0,
+    "ratingCount": 1,
+    "eta": "10–30 min",
+    "minOrder": 12,
+    "address": "28 Rue du Capitaine Jude, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1PQAmViLSg2AIlT3XcukBhisr5LJz6mEQnwqv",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1Gg5Ml3hCM9jglr0w87zJ2WXpRSYKoNEZ3cmv",
+    "schedule": {
+      "Dimanche": "18:30-21:30",
+      "Lundi": "11:30-14:00 / 18:30-21:30",
+      "Mardi": "11:30-14:00 / 18:30-21:30",
+      "Mercredi": "11:30-14:00 / 18:30-21:30",
+      "Jeudi": "11:30-14:00 / 18:30-21:30",
+      "Vendredi": "11:30-14:00 / 18:30-21:30",
+      "Samedi": "18:30-21:30"
+    },
+    "categories": [
+      {
+        "name": "Pannang",
+        "products": [
+          {
+            "name": "Pannang Poulet",
+            "price": 12.6,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/481785fac397076deb6ffadd92d67f81/a19bb09692310dfd41e49a96c424b3a6.jpeg"
+          },
+          {
+            "name": "Pannang Crevettes",
+            "price": 13.9,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Pannang Tofu",
+            "price": 12.6,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Green Curry",
+        "products": [
+          {
+            "name": "Green Curry Poulet",
+            "price": 12.6,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Green Curry Crevettes",
+            "price": 13.9,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/1d31daa4ef441a8e90255e071b74afcc/a19bb09692310dfd41e49a96c424b3a6.jpeg"
+          },
+          {
+            "name": "Green Curry Tofu Bio",
+            "price": 12.6,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Red Curry",
+        "products": [
+          {
+            "name": "Red Curry Poulet 🌶",
+            "price": 12.6,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/1c10af7c980a06cfee4b1817d554d28e/a19bb09692310dfd41e49a96c424b3a6.jpeg"
+          },
+          {
+            "name": "Red Curry Crevettes 🌶",
+            "price": 13.9,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Red Curry Tofu Bio 🌶",
+            "price": 12.6,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Tom Ka",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Massaman",
+        "productsCount": 2,
+        "products": []
+      },
+      {
+        "name": "Pad Thaï",
+        "productsCount": 2,
+        "products": []
+      },
+      {
+        "name": "Emincé de Poulet Mariné à la Thaï",
+        "productsCount": 1,
+        "products": []
+      },
+      {
+        "name": "Chicken Noodle Soup",
+        "productsCount": 1,
+        "products": []
+      }
+    ],
+    "note": "Suggestions du Chef: Green Curry Crevettes, Red Curry Poulet. Certaines photos proviennent du CDN Uber (tb-static.uber.com)."
+  },
+  {
+    "name": "Kebab Le 56",
+    "slug": "le-56",
+    "subtitle": "Halal · Indien · Kebab",
+    "eta": "10–30 min",
+    "minOrder": 12,
+    "address": "44 Rue du Maréchal Leclerc, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1Api8OIT4ovTZ23y4HxideEcQV7PYumkXFqMt",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1ApFbzrZ4ovTZ23y4HxideEcQV7PYumkXFqMt",
+    "schedule": {
+      "Dimanche": "11:00-15:00 / 17:00-23:00",
+      "Lundi": "11:00-15:00 / 17:00-22:30",
+      "Mardi": "11:00-15:00 / 17:00-23:00",
+      "Mercredi": "11:00-15:00 / 17:00-23:00",
+      "Jeudi": "11:00-15:00 / 17:00-23:00",
+      "Vendredi": "11:00-15:00 / 17:00-23:00",
+      "Samedi": "11:00-15:00 / 17:00-23:00"
+    },
+    "categories": [
+      {
+        "name": "Formules",
+        "products": [
+          {
+            "name": "Formule kebab",
+            "price": 10.0,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1OzvnLKCtnu5jLY7QhGi6H0NU8vDx3aoeXZP1"
+          },
+          {
+            "name": "Sandwich chicken chika",
+            "price": 10.7,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1uLQ3LuVhabArNc0UEMpV4wjYz8CFtGkPO6iy"
+          },
+          {
+            "name": "Sandwich american steak",
+            "price": 10.7,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1mIdVRSCOB819g5kiuJHCNtW6eTO72hzxPfGX"
+          },
+          {
+            "name": "Sandwich kefta",
+            "price": 10.0,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1PnP3UQLSg2AIlT3XcukBhisr5LJz6mEQnwqv"
+          },
+          {
+            "name": "Burger steak",
+            "price": 12.0,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1jQlLPxF3EKzw8GHT1BiSbcURq92tZXsJxguA"
+          },
+          {
+            "name": "Assiette Kebab",
+            "price": 13.0,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1B5t5iaU1iek2s8uaPYvqBQrcHzfU5VSdORG9"
+          },
+          {
+            "name": "Burger Végé",
+            "price": 11.6,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1LcQsds5NvPybYX51J8kdUxZHWzTa3ewKpsBh"
+          },
+          {
+            "name": "Galette Kebab Frites",
+            "price": 10.0,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1X7r65IwlX81hBbYUmti02JjVeZAq9sFDHp4z"
+          }
+        ]
+      },
+      {
+        "name": "Namasté Indian",
+        "products": [
+          {
+            "name": "Riz avec pois chiches",
+            "price": 5.8,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq12LA7vPlgk753RYcLgTFjNqt9un4sHDdZeJXS"
+          },
+          {
+            "name": "Assiette de grillades avec riz basmatique",
+            "price": 12.8,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1Du4yHbl5SwmUQApjE9tN4WanP1h6Fo7slJiv"
+          },
+          {
+            "name": "un Samoussa viande hachée (1)",
+            "price": 2.3,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1ubewZBVhabArNc0UEMpV4wjYz8CFtGkPO6iy"
+          },
+          {
+            "name": "Samoussa poulet (1)",
+            "price": 2.3,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1FYjeAfi40zTw9r2KmNuafUvhOXsPdcMCQJtj"
+          },
+          {
+            "name": "Assiette de cuisse de poulet et riz basmatique",
+            "price": 12.8,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1RXUZsGW0X2IgjWZa7oezAy5CPO6Rvd9qwsfG"
+          },
+          {
+            "name": "Samoussa fromage (1)",
+            "price": 2.3,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1ubewZBVhabArNc0UEMpV4wjYz8CFtGkPO6iy"
+          }
+        ]
+      },
+      {
+        "name": "Les Tacos",
+        "products": [
+          {
+            "name": "Tacos une viande (1 viande)",
+            "price": 8.99,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1gDVDFyPj8vxkpPGtCqVmzLrgWKAsXEhBuf9b"
+          },
+          {
+            "name": "Tacos une viande (2 viande)",
+            "price": 11.6,
+            "optionsCount": 4,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1VWKz7U16lhTj9t5D4RkUrOLZWoI0yGwvQVYx"
+          },
+          {
+            "name": "Tacos une viande (3 viande)",
+            "price": 13.75,
+            "optionsCount": 3,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1AnMpMV4ovTZ23y4HxideEcQV7PYumkXFqMt0"
+          }
+        ]
+      },
+      {
+        "name": "Desserts et Crèmes Glacées",
+        "productsCount": 6,
+        "products": []
+      },
+      {
+        "name": "Les accompagnements",
+        "productsCount": 7,
+        "products": []
+      },
+      {
+        "name": "Les Boissons",
+        "productsCount": 23,
+        "products": []
+      }
+    ],
+    "note": "Suggestions du Chef: Galette Kebab Frites, Tacos 2 viandes."
+  },
+  {
+    "name": "Carrefour",
+    "slug": "carrefour",
+    "subtitle": "Carrefour Express Wilson",
+    "eta": "10–30 min",
+    "minOrder": 12,
+    "address": "10 Avenue du Président Wilson, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1WN5gbi3Kf70NbDLxwVuQtPZlzGgrhCiFEqs6",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1Aplxkx14ovTZ23y4HxideEcQV7PYumkXFqMt",
+    "schedule": {
+      "Dimanche": "Fermé",
+      "Lundi": "08:00-21:00",
+      "Mardi": "08:00-21:00",
+      "Mercredi": "08:00-21:00",
+      "Jeudi": "08:00-21:00",
+      "Vendredi": "08:00-21:00",
+      "Samedi": "08:00-21:00"
+    },
+    "categoriesCounts": {
+      "Confiseries": "~65 (Bonbons, Confiseries au chocolat, Tablettes, Confiseries de poche, Chocolats pâtissiers)",
+      "Conserves et Bocaux": "~80 (Légumes, Plats cuisinés, Poissons, Soupes, Pâtés et Terrines)",
+      "Cave à Bières": "~80 (Spécialités, Blondes, Cidres, Brunes/Ambrées, Blanches, Abbaye, Sans alcool)",
+      "Biscuits et Goûters": 161,
+      "Pâtes, Riz et Féculents": 77,
+      "Eaux, Jus, Sodas & Energisants": 168,
+      "Foire aux Vins": 125,
+      "Apéritif Dinatoire": 120,
+      "Boissons Chaudes": 96,
+      "Vos produits préférés Carrefour": 133,
+      "Hygiène": 193,
+      "Repas Express": 130,
+      "Spiritueux": 109,
+      "Petit Déjeuner": 98,
+      "Petits Prix": 78,
+      "Fruits et Légumes": 50,
+      "Surgelés": 97,
+      "L'entretien de la maison": 135,
+      "Assaisonnements et Condiments": 73,
+      "Pour la Maison": 58,
+      "Laitage et Produits Frais": 77,
+      "Animaux": 51,
+      "Sucres, Farines et Aides à la Pâtisserie": 57,
+      "Cuisine du Monde": 44,
+      "Pains et Pâtisseries": 51,
+      "Fromagerie": 60,
+      "Act For Food": 19,
+      "Charcuterie": 79,
+      "Sauces": 69,
+      "Yaourts et Desserts": 65,
+      "Beauté": 18,
+      "Alimentation spécifique": 20,
+      "Volaille et Rôtisserie": 14,
+      "Tout le bio": 17,
+      "Monde de Bébé": 20,
+      "Boucherie": 8,
+      "Poissonnerie": 7,
+      "Fidélité Carrefour": 76,
+      "Loisirs": 24,
+      "Le Corner des Nouveautés": 19
+    },
+    "note": "CATALOGUE ÉPICERIE ~2900 produits — non transcrit intégralement. Les photos produits proviennent du CDN Uber Eats (tb-static.uber.com), signe d'un catalogue synchronisé. Pour récupérer l'intégralité : export base de données ou scraping automatisé navigateur."
+  },
+  {
+    "name": "Food Time",
+    "slug": "food-time",
+    "subtitle": "Pizza · Burger · Kebab · Salade · Desserts",
+    "description": "Fast food • Pizzas • Burgers",
+    "eta": "10–30 min",
+    "minOrder": 12,
+    "address": "14 Route de Nantes, Séné",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1PzlxccLSg2AIlT3XcukBhisr5LJz6mEQnwqv",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1AzZPWw4ovTZ23y4HxideEcQV7PYumkXFqMt0",
+    "schedule": {
+      "Dimanche": "18:00-22:00",
+      "Lundi": "11:30-14:00 / 18:00-23:00",
+      "Mardi": "11:30-14:00 / 18:00-23:00",
+      "Mercredi": "11:30-14:00 / 18:00-23:00",
+      "Jeudi": "11:30-14:00 / 18:00-23:00",
+      "Vendredi": "11:30-14:00 / 18:00-23:00",
+      "Samedi": "11:30-14:00 / 18:00-23:00"
+    },
+    "categories": [
+      {
+        "name": "Kébab 🥙",
+        "products": [
+          {
+            "name": "Formule Kébab + Frites + Boisson",
+            "description": "Kebab, frites, boisson, sauce au choix, pain",
+            "price": 10.8,
+            "optionsCount": 2,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Les Paninis",
+        "products": [
+          {
+            "name": "Jambon Fromage",
+            "price": 6.25,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Chorizo Fromage",
+            "price": 6.25,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "3 Fromages",
+            "description": "Mozzarella, gorgonzola, chèvre",
+            "price": 6.25,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Salade de saison 🥗",
+        "products": [
+          {
+            "name": "Salade Poulet",
+            "description": "Salade, tomate, poulet, fromage, sauce, pain",
+            "price": 9.3,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Bol'Box",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Sandwich / Tacos",
+        "productsCount": 4,
+        "products": []
+      },
+      {
+        "name": "Les Burgers 🍔",
+        "productsCount": 16,
+        "products": []
+      },
+      {
+        "name": "Gratin",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Les Pizzas 🍕",
+        "productsCount": 11,
+        "products": []
+      },
+      {
+        "name": "Desserts 🍩",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Boissons",
+        "productsCount": 11,
+        "products": []
+      }
+    ]
+  },
+  {
+    "name": "Sushis world",
+    "slug": "sushis-world",
+    "subtitle": "Sushi",
+    "rating": 5.0,
+    "ratingCount": 1,
+    "eta": "10–30 min",
+    "minOrder": 12,
+    "address": "1 Place d'Irlande, Séné",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1X6FfzSwlX81hBbYUmti02JjVeZAq9sFDHp4z",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq11FxTLsSP4IrtyUpHxNwzQM9i2b6T5oCE0LfV",
+    "schedule": {
+      "Dimanche": "Fermé",
+      "Lundi": "12:00-13:40 / 18:15-21:00",
+      "Mardi": "12:00-13:40 / 18:15-21:00",
+      "Mercredi": "12:00-13:40 / 18:15-21:00",
+      "Jeudi": "12:00-13:40 / 18:15-21:00",
+      "Vendredi": "12:00-13:40 / 18:15-21:00",
+      "Samedi": "12:00-13:40"
+    },
+    "categories": [
+      {
+        "name": "Plateaux Sushis",
+        "products": [
+          {
+            "name": "Plateau Sushi",
+            "price": 28.5,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/8123b0695354cb7776d3c46164f98271/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Sushi Balls",
+            "price": 15.2,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/473132fad262587596e0e34ef448b64e/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "Makis Crunchy",
+        "products": [
+          {
+            "name": "Maki Crunchy Au Saumon Crème Cheese Combava",
+            "price": 14.3,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/3fd6093e7f8b91a834b9b3a040c6c6a7/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Maki Crunchy Au Poulet Thaï",
+            "price": 14.3,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/dbf71b574b47fef8f53dd168331c1e1e/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "Pokés Bowls",
+        "products": [
+          {
+            "name": "Poke Bowl Poulet Katsu",
+            "price": 16.6,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/fe4d473a8296464b49ad57f9c60d103c/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Poke Bowl Saumon",
+            "price": 16.6,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/daaffa179ba4364cb2f6a41b7b47ff16/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Poke Bowl Œufs Ajitama",
+            "price": 16.6,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/b2ee96f0f95e28c467d52e889f8cc054/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "Onigiris",
+        "productsCount": 2,
+        "products": []
+      },
+      {
+        "name": "Spécialités Japonaises",
+        "productsCount": 5,
+        "products": []
+      },
+      {
+        "name": "Accompagnements",
+        "productsCount": 6,
+        "products": []
+      },
+      {
+        "name": "Desserts",
+        "productsCount": 2,
+        "products": []
+      }
+    ]
+  },
+  {
+    "name": "BUFF-ET",
+    "slug": "buff-et",
+    "subtitle": "Salade · Oriental",
+    "badge": "Exclusivité",
+    "eta": "10–30 min",
+    "minOrder": 20,
+    "address": "9 Avenue Georges Pompidou, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1h51ckLdW9eq1TbXptEsna4ZVuF3K6oHz2Dfw",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1gJ1wWlPj8vxkpPGtCqVmzLrgWKAsXEhBuf9b",
+    "schedule": {
+      "Dimanche": "11:00-16:00 / 16:00-22:00",
+      "Lundi": "Fermé",
+      "Mardi": "11:30-14:30 / 18:30-22:00",
+      "Mercredi": "18:30-22:00",
+      "Jeudi": "11:30-14:30 / 18:30-22:00",
+      "Vendredi": "11:30-14:30 / 18:30-23:00",
+      "Samedi": "11:30-14:30 / 18:30-23:00"
+    },
+    "categories": [
+      {
+        "name": "Les Formules",
+        "products": [
+          {
+            "name": "Formule 1",
+            "description": "Sauté de bœuf, accompagné de riz ou de boulgour, dessert au choix",
+            "price": 22.5,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1KOwtrjyIfRsMtZBV8xlOhaLXEvAP7YD0oTU1"
+          },
+          {
+            "name": "Formule 2",
+            "description": "Poulet, accompagné de boulgour ou de riz, dessert au choix",
+            "price": 21.0,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1wvgoqkGi3A0ehYjasHt2Vy1GPovzXk7CQEgr"
+          },
+          {
+            "name": "Formule 3",
+            "description": "Poulet, accompagné de boulgour ou de riz, dessert au choix",
+            "price": 19.0,
+            "optionsCount": 2,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Entrées - Mezzé",
+        "products": [
+          {
+            "name": "Humus",
+            "description": "Purée de pois chiches, tahini, citron et huile d'olive",
+            "price": 4.5,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Patlican Ezmesi",
+            "description": "Aubergine grillée, yaourt, ail et huile d'olive",
+            "price": 4.5,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Corba",
+            "description": "Soupe maison, variant selon le jour",
+            "price": 6.0,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Cig Kofte",
+            "description": "Boulgour fin, tomates, épices piquantes et herbes fraîches",
+            "price": 4.5,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Cacik",
+            "description": "Yaourt frais au concombre, ail, menthe et aneth",
+            "price": 4.5,
+            "optionsCount": 0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1jQOpkeF3EKzw8GHT1BiSbcURq92tZXsJxguA"
+          },
+          {
+            "name": "Ezme",
+            "description": "Tomates concassées, piments verts, oignons, persil et citron",
+            "price": 4.5,
+            "optionsCount": 0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq12DGhjogk753RYcLgTFjNqt9un4sHDdZeJXSl"
+          },
+          {
+            "name": "Lahmacun",
+            "description": "Pâte fine garnie de viande hachée, tomates, oignons et épices",
+            "price": 6.0,
+            "optionsCount": 0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1bc0nWMrPAldvIKW9EGciwZLuFmX03syYznVN"
+          }
+        ]
+      },
+      {
+        "name": "Grill - Izgara",
+        "products": [
+          {
+            "name": "Buff-Et",
+            "description": "Entrecôte grillée, accompagnée de riz et des frites, sauce au choix et taille (150gr, 200gr, 250gr)",
+            "price": 25.5,
+            "optionsCount": 2,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1pLXFp8DQv2pu18mazcXeHUJWhLIixl5sD9Gw"
+          },
+          {
+            "name": "Adana Kebab",
+            "description": "Viande d'agneau hachée, piment rouge, poivron rouge, épices et sel, accompagnée de riz et frites, sauce au choix",
+            "price": 20.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1BM6zipU1iek2s8uaPYvqBQrcHzfU5VSdORG9"
+          },
+          {
+            "name": "Tavuk-Et",
+            "description": "Brochettes de poulet grillées, accompagnées de riz et frites, sauce au choix (150gr, 200gr, 250gr)",
+            "price": 20.0,
+            "optionsCount": 2,
+            "image": null
+          },
+          {
+            "name": "Köfte",
+            "description": "Viande hachée de bœuf, oignon, persil, ail, épices et sel, accompagnée de riz et frites, sauce au choix",
+            "price": 20.5,
+            "optionsCount": 1,
+            "image": null
+          },
+          {
+            "name": "Pirzola",
+            "description": "Côtelettes d'agneau grillées, accompagnées de riz et frites, sauce au choix (150gr, 200gr, 250gr)",
+            "price": 24.0,
+            "optionsCount": 2,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Les Desserts",
+        "productsCount": 4,
+        "products": []
+      },
+      {
+        "name": "Les Boissons",
+        "productsCount": 8,
+        "products": []
+      }
+    ],
+    "note": "Badge Exclusivité. Suggestions du Chef: Formule 1, Lahmacun, Buff-Et."
+  },
+  {
+    "name": "Itamae",
+    "slug": "itamae",
+    "subtitle": "Sushi",
+    "description": "Spécialités Japonaises",
+    "eta": "20–40 min",
+    "minOrder": 12,
+    "address": "33 Rue de la Fontaine, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1z8rJiUtbRyZkqWrYJjFv7X8cueB0oM4LG6QH",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1XXqqHEwlX81hBbYUmti02JjVeZAq9sFDHp4z",
+    "schedule": {
+      "Dimanche": "Fermé",
+      "Lundi": "Fermé",
+      "Mardi": "10:00-10:30",
+      "Mercredi": "Fermé",
+      "Jeudi": "Fermé",
+      "Vendredi": "Fermé",
+      "Samedi": "Fermé"
+    },
+    "scheduleWarning": "Horaires visiblement incomplets sur le site (seulement mardi 10:00-10:30) — probablement en cours de configuration.",
+    "categories": [
+      {
+        "name": "Menus 🍣",
+        "products": [
+          {
+            "name": "🍣MENU NIGIRI (10 pièces)",
+            "description": "Sélection premium nigiris. 10 pièces. 2 saumon, 2 daurade royale, 2 maquereau, 2 saumon aburi, 2 maquereau aburi. *Aburi = cuit au chalumeau + fleur de sel de Guérande",
+            "price": 36.8,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1IS4CIFnJ1hABSisg8odCQX6F34YUlPecVnwq"
+          },
+          {
+            "name": "🍱 MENU 2 PERSONNES (42 pièces)",
+            "description": "California rolls : PHIL et JOE. Makis : Saumon et Daurade Royale. Nigiri : Saumon et Daurade Royale. 10 pièces de sashimi",
+            "price": 69.0,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1bVsDz9rPAldvIKW9EGciwZLuFmX03syYznVN"
+          },
+          {
+            "name": "🍱MENU ASSORTIMENT (21 pièces)",
+            "description": "California, nigiri, maki et sashimi. 21 pièces.",
+            "price": 34.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1fSC9Id6oUQdq3We2pgrTizFKDa5h9YRMm4fx"
+          },
+          {
+            "name": "🍱 MENU CALIFORNIA (24 pièces)",
+            "description": "Assortiment rolls signature. 24 pièces.",
+            "price": 36.8,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1pjkIzxgDQv2pu18mazcXeHUJWhLIixl5sD9G"
+          }
+        ]
+      },
+      {
+        "name": "Menus midi 🍣",
+        "products": [
+          {
+            "name": "Menu « Sake » (13 pièces)",
+            "description": "6 Maki Saumon, 2 Nigiri Saumon, 5 Sashimi Saumon",
+            "price": 20.7,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Menu « Hiru » (16 pièces)",
+            "description": "8 California Roll Phil, 6 Maki Concombre/Fromage, 2 Nigiri Saumon",
+            "price": 20.7,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Menu « Ura » (16 pièces)",
+            "description": "8 California Roll Phil, 8 California Roll Glen",
+            "price": 20.7,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Menu « Nori » (18 pièces)",
+            "description": "6 Maki Saumon, 6 Maki Concombre/Fromage, 6 Maki Daurade",
+            "price": 20.7,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Menu « Sashimi » (10 pièces)",
+            "description": "10 pièces de Sashimi, 1 bol de riz vinaigré",
+            "price": 20.7,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Nigiris 🍣",
+        "products": [
+          {
+            "name": "Saumon écossais",
+            "price": 6.9,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Maquereau Mariné",
+            "price": 6.9,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Saumon écossais, Sauce Épicée « Maison »",
+            "price": 8.05,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Saumon écossais Aburi, fleur de sel de Guérande",
+            "price": 8.05,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Maquereau Aburi, fleur de sel de Guérande",
+            "price": 8.05,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Daurade Royale Française",
+            "price": 9.2,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Daurade Royale Française, jus et zeste de citron",
+            "price": 10.35,
+            "optionsCount": 0,
+            "image": null
+          },
+          {
+            "name": "Daurade Royale Française, Yuzukosho",
+            "price": 10.35,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Makis 🍙",
+        "productsCount": 13,
+        "products": []
+      },
+      {
+        "name": "Mochi traditionnel",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Mochi Glacé",
+        "productsCount": 5,
+        "products": []
+      },
+      {
+        "name": "California Rolls 🍱(8 pièces)",
+        "productsCount": 14,
+        "products": []
+      },
+      {
+        "name": "Sashimis 🐟",
+        "productsCount": 5,
+        "products": []
+      },
+      {
+        "name": "Chirashis 🍚",
+        "productsCount": 3,
+        "products": []
+      },
+      {
+        "name": "Accompagnements & sauces 🥢",
+        "productsCount": 8,
+        "products": []
+      },
+      {
+        "name": "Boissons 🥤",
+        "productsCount": 8,
+        "products": []
+      }
+    ]
+  },
+  {
+    "name": "Le Depanneur",
+    "slug": "le-depanneur",
+    "subtitle": "Desserts · Alcool",
+    "eta": "10–25 min",
+    "minOrder": 20,
+    "address": "1 Place des Lices, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1mmYGqPOB819g5kiuJHCNtW6eTO72hzxPfGXj",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq18SsWMB2FGMWJLy0egAY9jImqKTXNwnDoVQCE",
+    "schedule": {
+      "Dimanche": "19:00-23:00",
+      "Lundi": "19:00-23:00",
+      "Mardi": "19:00-23:00",
+      "Mercredi": "19:00-23:00",
+      "Jeudi": "19:00-23:00",
+      "Vendredi": "19:00-23:00",
+      "Samedi": "19:00-23:00"
+    },
+    "categories": [
+      {
+        "name": "Boissons (33 cl) 🥤",
+        "products": [
+          {
+            "name": "Coca-Cola",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq17LHHFhxeRsX8ELkpHmOu4CfMUcVlagYjAzGQ"
+          },
+          {
+            "name": "Bouteille d'Eau (50cl)",
+            "price": 2.5,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1kPRwyREHy2d3wcvJW016OVzQU8ahnxSMigYX"
+          },
+          {
+            "name": "Sprite",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1exy65I8lQaHiFqI8gYypXNLWdZTMVfPxwCGE"
+          },
+          {
+            "name": "Coca-Cola Zéro",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq13HH8yHQjSah4uTpIYcrU0vyH3Z1z5mBtbgsW"
+          },
+          {
+            "name": "Orangina",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq15FLOs8RjcMX41SRhIEdla76yoAfO3WwrDVPg"
+          },
+          {
+            "name": "Fanta Orange",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq14aWt3z0dgB9aKNiWqmw6Sv48sfGDU5Z7pbQX"
+          },
+          {
+            "name": "Fanta Citron",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1hkGxhjdW9eq1TbXptEsna4ZVuF3K6oHz2Dfw"
+          },
+          {
+            "name": "Tropico",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1PCV943LSg2AIlT3XcukBhisr5LJz6mEQnwqv"
+          },
+          {
+            "name": "Schweppes Agrum",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq134iDKXQjSah4uTpIYcrU0vyH3Z1z5mBtbgsW"
+          },
+          {
+            "name": "Oasis Tropical",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1iHH0V9P79TQf8GVk61XldrRSENJLz25Oupx3"
+          },
+          {
+            "name": "Ice Tea",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq12hDoj9gk753RYcLgTFjNqt9un4sHDdZeJXSl"
+          },
+          {
+            "name": "Oasis Pomme-Cassis",
+            "price": 3.0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq11hY3EsSP4IrtyUpHxNwzQM9i2b6T5oCE0LfV"
+          }
+        ]
+      },
+      {
+        "name": "Sucré",
+        "products": [
+          {
+            "name": "Haribo Croco PIK 120G",
+            "price": 4.0
+          },
+          {
+            "name": "Granola Pépite Chocolat 184 G",
+            "price": 5.2
+          },
+          {
+            "name": "LU Barquette Chocolat 120 G",
+            "price": 3.6
+          },
+          {
+            "name": "Granola Cookie Amande 184 G",
+            "price": 5.2
+          },
+          {
+            "name": "Haribo Schtroumpfs 120G",
+            "price": 4.0
+          },
+          {
+            "name": "Haribo Tagada 120G",
+            "price": 4.0
+          },
+          {
+            "name": "KINDER BUENO 43 G",
+            "price": 3.0
+          },
+          {
+            "name": "KINDER CHOCOLAT 12,5 G (x4)",
+            "price": 2.4
+          },
+          {
+            "name": "MARS 51 G",
+            "price": 3.0
+          },
+          {
+            "name": "CRUNCH 35 G",
+            "price": 3.0
+          },
+          {
+            "name": "TWIX 50 G",
+            "price": 3.0
+          },
+          {
+            "name": "SNICKERS 50 G",
+            "price": 3.0
+          },
+          {
+            "name": "M&MS 45 G",
+            "price": 3.0
+          },
+          {
+            "name": "KIT KAT 41,5 G",
+            "price": 3.0
+          },
+          {
+            "name": "LION 42 G",
+            "price": 3.0
+          },
+          {
+            "name": "Haribo Dragibus 120G",
+            "price": 4.0
+          },
+          {
+            "name": "Haribo POLKA 120G",
+            "price": 4.0
+          },
+          {
+            "name": "Tâche langue",
+            "price": 0.6
+          },
+          {
+            "name": "KINDER BUENO WHITE 43 G",
+            "price": 3.0
+          }
+        ],
+        "imagesNote": "Photos CDN Uber (tb-static.uber.com), hashes dans le HTML source"
+      },
+      {
+        "name": "Alcool",
+        "products": [
+          {
+            "name": "LEFFE PACK 12*33 CL / 6,6%",
+            "price": 40.25
+          },
+          {
+            "name": "POLIAKOV 70 CL",
+            "price": 40.25
+          },
+          {
+            "name": "CAPTAIN MORGAN 70 CL",
+            "price": 40.25
+          },
+          {
+            "name": "LEFFE UNITÉ 33 CL / 6,6%",
+            "price": 4.6
+          },
+          {
+            "name": "DESPERADOS UNITÉ 33 CL / 5,9%",
+            "price": 4.6
+          },
+          {
+            "name": "POLIAKOV 1 L",
+            "price": 57.5
+          },
+          {
+            "name": "ABSOLUT 70 CL",
+            "price": 46.0
+          },
+          {
+            "name": "CIROC PEACH 70 CL",
+            "price": 80.0
+          },
+          {
+            "name": "CIROC RED BERRY 70 CL",
+            "price": 80.0
+          },
+          {
+            "name": "CIROC MANGO 70 CL",
+            "price": 80.0
+          },
+          {
+            "name": "CIROC Pineapple 70 CL",
+            "price": 80.0
+          },
+          {
+            "name": "CIROC Apple 70 CL",
+            "price": 80.0
+          },
+          {
+            "name": "3 RIVIÈRES 70CL",
+            "price": 40.25
+          },
+          {
+            "name": "HAVANA ESPECIAL 3 ANS (AMBRÉ) 70 CL",
+            "price": 46.0
+          },
+          {
+            "name": "BALLANTINES 70 CL",
+            "price": 40.25
+          },
+          {
+            "name": "JACK DANIELS 70 CL",
+            "price": 51.75
+          },
+          {
+            "name": "GIBSON'S 70 CL",
+            "price": 40.25
+          },
+          {
+            "name": "BEEFEATER 70 CL",
+            "price": 46.0
+          },
+          {
+            "name": "BOMBAY SAPPHIRE 70 CL",
+            "price": 57.5
+          },
+          {
+            "name": "JÄGERMEISTER 70 CL",
+            "price": 46.0
+          },
+          {
+            "name": "TEQUILA 70 CL",
+            "price": 40.25
+          },
+          {
+            "name": "RICARD 50 CL",
+            "price": 34.5
+          },
+          {
+            "name": "GET 27 70 CL",
+            "price": 34.5
+          },
+          {
+            "name": "GET 31 70 CL",
+            "price": 34.5
+          },
+          {
+            "name": "Baileys 70 CL",
+            "price": 34.5
+          },
+          {
+            "name": "Malibu 70 CL",
+            "price": 34.5
+          }
+        ],
+        "imagesNote": "Photos CDN Uber"
+      },
+      {
+        "name": "Soft",
+        "productsCount": 16,
+        "products": []
+      },
+      {
+        "name": "Vin / Champagne",
+        "productsCount": 8,
+        "products": []
+      },
+      {
+        "name": "Snacks",
+        "productsCount": 4,
+        "products": []
+      },
+      {
+        "name": "Extras",
+        "productsCount": 9,
+        "products": []
+      },
+      {
+        "name": "Canette",
+        "productsCount": 13,
+        "products": []
+      }
+    ]
+  },
+  {
+    "name": "Fabbrica Pizza",
+    "slug": "fabbrica-pizza",
+    "subtitle": "Pizza",
+    "description": "Pizzas artisanales",
+    "rating": 5.0,
+    "ratingCount": 6,
+    "eta": "10–30 min",
+    "minOrder": 15,
+    "address": "5 Rue Winston Churchill, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq14CVnFa0dgB9aKNiWqmw6Sv48sfGDU5Z7pbQX",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq10lD1vkipkldAqJzVSEIsHOjNtfYrgi7UvGbK",
+    "schedule": {
+      "Dimanche": "18:00-21:30",
+      "Lundi": "Fermé",
+      "Mardi": "11:00-14:00 / 18:00-21:30",
+      "Mercredi": "11:00-14:00 / 18:00-21:30",
+      "Jeudi": "11:00-14:00 / 18:00-21:30",
+      "Vendredi": "11:00-14:00 / 18:00-22:00",
+      "Samedi": "11:30-14:00 / 18:00-22:00"
+    },
+    "categories": [
+      {
+        "name": "Mise en bouche",
+        "products": [
+          {
+            "name": "Bouchées de camembert",
+            "price": 8.5,
+            "optionsCount": 0,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1rXzMOujfvqew08PhgdQXtWYc4VS2opRjxMNs"
+          },
+          {
+            "name": "Préfou de chez nous",
+            "price": 8.5,
+            "optionsCount": 0,
+            "image": null
+          }
+        ]
+      },
+      {
+        "name": "Les Classiques",
+        "products": [
+          {
+            "name": "Pizza Reine",
+            "price": 9.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq12Le1xxgk753RYcLgTFjNqt9un4sHDdZeJXSl"
+          },
+          {
+            "name": "Pizza Marguerita",
+            "price": 9.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1lMV2K5jdzsEjmxLAcG9WSC2rtwYQXFh4VuNo"
+          },
+          {
+            "name": "Pizza sicilienne",
+            "price": 9.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1E0VOKWuufU0BnGPIF6zbq5sVpcQKYhE31RAw"
+          }
+        ]
+      },
+      {
+        "name": "Les Incontournables",
+        "products": [
+          {
+            "name": "Pizza végétarienne",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1DDgAc0l5SwmUQApjE9tN4WanP1h6Fo7slJiv"
+          },
+          {
+            "name": "Pizza 4 saisons",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1LoAVDD5NvPybYX51J8kdUxZHWzTa3ewKpsBh"
+          },
+          {
+            "name": "Pizza tartiflette",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1t65BHTq16Jh2q5AVLxYIyPswa90diEHSFRnU"
+          },
+          {
+            "name": "Pizza océane",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1FJGlRYi40zTw9r2KmNuafUvhOXsPdcMCQJtj"
+          },
+          {
+            "name": "Pizza 5 Fromages",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1rDtdSQfvqew08PhgdQXtWYc4VS2opRjxMNsa"
+          },
+          {
+            "name": "Pizza barbecue",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1d4grpkzafrcCsAd9OjT3pP412htivwkxy0MR"
+          },
+          {
+            "name": "Pizza indienne",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1eo24dp8lQaHiFqI8gYypXNLWdZTMVfPxwCGE"
+          },
+          {
+            "name": "Pizza kebab",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq12LWuke1gk753RYcLgTFjNqt9un4sHDdZeJXS"
+          },
+          {
+            "name": "Pizza provençale",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq11iQxK9SP4IrtyUpHxNwzQM9i2b6T5oCE0LfV"
+          },
+          {
+            "name": "Pizza lune de miel",
+            "price": 12.5,
+            "optionsCount": 1,
+            "image": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq16WhHwoXAZzdU2nPLeFsbvMEw3o7xOJ5VGTl9"
+          }
+        ]
+      },
+      {
+        "name": "Les Audacieuses",
+        "productsCount": 5,
+        "products": []
+      },
+      {
+        "name": "Vins",
+        "productsCount": 2,
+        "products": []
+      },
+      {
+        "name": "Bières🍾",
+        "productsCount": 7,
+        "products": []
+      },
+      {
+        "name": "Desserts et Crèmes Glacées",
+        "productsCount": 7,
+        "products": []
+      },
+      {
+        "name": "Boissons",
+        "productsCount": 8,
+        "products": []
+      }
+    ]
+  },
+  {
+    "name": "My Couscous",
+    "slug": "my-couscous",
+    "subtitle": "Oriental · Halal",
+    "rating": 5.0,
+    "ratingCount": 1,
+    "eta": "10–30 min",
+    "minOrder": 12,
+    "address": "4 Passage de Fareham, Vannes",
+    "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1g5WnpaJPj8vxkpPGtCqVmzLrgWKAsXEhBuf9",
+    "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1GwtptNhCM9jglr0w87zJ2WXpRSYKoNEZ3cmv",
+    "schedule": {
+      "Dimanche": "11:00-13:00 / 17:30-21:30",
+      "Lundi": "11:00-13:30 / 17:30-21:30",
+      "Mardi": "11:00-13:30 / 17:30-21:30",
+      "Mercredi": "11:00-13:30 / 17:30-21:30",
+      "Jeudi": "11:00-13:30 / 17:30-21:30",
+      "Vendredi": "11:00-13:30 / 17:30-21:30",
+      "Samedi": "11:00-13:30 / 17:30-21:30"
+    },
+    "categories": [
+      {
+        "name": "Petite Box",
+        "products": [
+          {
+            "name": "Petite box légumes",
+            "price": 7.0,
+            "optionsCount": 1,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/81cc00ebeb08f67a5b0b619239b50319/bc9c318a9c96996e2d990faf2b0c65f6.jpeg"
+          },
+          {
+            "name": "Petite box 1 viande",
+            "price": 9.0,
+            "optionsCount": 2,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/62a77761c63417f904659d7ad74617d6/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Petite box 2 viandes",
+            "price": 11.0,
+            "optionsCount": 2,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/d6c8b2b562ce86512337a9c3c361c2f2/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Petite box 3 viandes",
+            "price": 13.0,
+            "optionsCount": 2,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/d7ee21df1f828988ecf689d5fc5ec7be/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "Grande Box",
+        "products": [
+          {
+            "name": "Grande box légumes",
+            "price": 9.0,
+            "optionsCount": 1,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/91cc801096a2f5e64849f5d06d06fb11/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Grande box 1 viande",
+            "price": 12.0,
+            "optionsCount": 2,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/5eb83c4d70b5eb90086ff1af577defe6/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Grande box 2 viandes",
+            "price": 15.0,
+            "optionsCount": 2,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/eab3288416072e2ed501cb338ea872d4/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          },
+          {
+            "name": "Grande box 3 viandes",
+            "price": 17.0,
+            "optionsCount": 2,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/7b62e6b918ab120f7bf26cbc35914b29/70aa2a4db7f990373ca9c376323e3dea.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "products": [
+          {
+            "name": "Baklava",
+            "price": 2.6,
+            "optionsCount": 0,
+            "image": "https://tb-static.uber.com/prod/image-proc/processed_images/83d9e183eab67ed09dbb363d858647d2/5143f1e218c67c20fe5a4cd33d90b07b.jpeg"
+          }
+        ]
+      },
+      {
+        "name": "Boissons",
+        "productsCount": 9,
+        "products": []
+      },
+      {
+        "name": "Suppléments",
+        "productsCount": 4,
+        "products": []
+      }
+    ]
+  },
+  {
+    "_section": "a-venir",
+    "upcoming": [
+      {
+        "name": "Ryoko",
+        "subtitle": "Ramen",
+        "badge": "Exclusivité",
+        "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1UBsJQ1eegBxA8tF4pWcYwNiaOIb1Ru7vqXDl",
+        "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq13A4wwxSQjSah4uTpIYcrU0vyH3Z1z5mBtbgs"
+      },
+      {
+        "name": "Amrit Restaurant",
+        "subtitle": "Oriental",
+        "banner": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1beCR0NrPAldvIKW9EGciwZLuFmX03syYznVN",
+        "logo": "https://gmb2mezqxh.ufs.sh/f/hFiUnpdW9eq1IUtSVEnJ1hABSisg8odCQX6F34YUlPecVnwq"
+      }
+    ]
+  }
+]

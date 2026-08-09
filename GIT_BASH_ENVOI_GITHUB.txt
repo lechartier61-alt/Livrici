@@ -1,0 +1,49 @@
+COMMANDES GIT BASH POUR ENVOYER LIVRICI SUR GITHUB
+==================================================
+
+1) Dézippe le dossier préparé.
+
+Exemple si tu le mets sur le Bureau :
+
+cd /c/Users/TON_NOM/Desktop/livrici-github-ready
+
+Remplace TON_NOM par ton nom d'utilisateur Windows.
+
+2) Initialise Git et prépare le commit :
+
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit Livrici"
+
+3) Lie le dossier au dépôt GitHub :
+
+git remote add origin https://github.com/lechartier61-alt/Livrici.git
+
+Si Git dit que origin existe déjà, utilise plutôt :
+
+git remote set-url origin https://github.com/lechartier61-alt/Livrici.git
+
+4) Envoie sur GitHub :
+
+git push -u origin main --force-with-lease
+
+Si GitHub refuse parce que le dépôt contient déjà des fichiers, fais :
+
+git pull origin main --allow-unrelated-histories
+git push -u origin main --force-with-lease
+
+IMPORTANT
+---------
+- Ne mets pas de fichier .env sur GitHub.
+- Les vrais mots de passe, clés Stripe, SMTP, DATABASE_URL et JWT_SECRET doivent rester dans l'hébergeur, pas dans le dépôt.
+- Quand Git Bash demande un mot de passe GitHub, utilise un Personal Access Token GitHub, pas le mot de passe de ton compte.
+
+
+CORRECTION SI LA FENÊTRE SE FERME APRÈS "OUI"
+---------------------------------------------
+Utilise plutôt :
+- Windows : double-clique sur LANCER_PUSH_FORCE_WINDOWS.bat
+- Git Bash : bash push_force_github_SANS_CRASH.sh
+
+Cette version garde la fenêtre ouverte et écrit push_force_log.txt.

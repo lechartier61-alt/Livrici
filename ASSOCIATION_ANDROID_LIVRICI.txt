@@ -1,0 +1,28 @@
+ASSOCIATION ANDROID / SITE LIVRICI — PRÊTE
+
+Le fichier suivant est déjà inclus :
+public/.well-known/assetlinks.json
+
+Configuration utilisée :
+- Domaine : https://livrici.com
+- Package Android : com.livrici.app
+- Partage des identifiants : activé
+- Android App Links : activés
+- Empreinte SHA-256 :
+  EA:EE:65:B6:77:77:22:A7:19:50:A8:45:0A:F6:F0:98:F2:39:4E:53:E0:85:90:E7:FC:6B:71:BD:3F:8B
+
+APRÈS LE PUSH GITHUB ET LE DÉPLOIEMENT RAILWAY
+
+1. Ouvrir :
+   https://livrici.com/.well-known/assetlinks.json
+
+2. Vérifier que le navigateur affiche le JSON.
+
+3. Retourner dans Google Play Console.
+
+4. Cliquer sur « Créer une association de site Web ».
+
+IMPORTANT
+Le package et l'empreinte ci-dessus proviennent de la capture fournie. S'ils ne
+correspondent pas à la version publiée sur Google Play, remplace-les par ceux de
+la section « Intégrité de l'application / Signature de l'application ».

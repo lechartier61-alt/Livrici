@@ -1,0 +1,50 @@
+name: Vérification Livrici
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests-et-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            server/package-lock.json
+
+      - name: Installer le frontend
+        run: npm ci --ignore-scripts
+
+      - name: Installer le serveur
+        run: npm --prefix server ci
+
+      - name: Tester le serveur
+        run: npm test
+
+      - name: Compiler le site
+        run: npm run build
+
+      - name: Vérifier les vulnérabilités de production
+        run: |
+          npm audit --omit=dev
+          npm --prefix server audit --omit=dev
+
+      - name: Vérifier la syntaxe du serveur
+        working-directory: server
+        run: |
+          set -e
+          for file in $(find src -name '*.js'); do
+            node --check "$file"
+          done

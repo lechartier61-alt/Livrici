@@ -1,0 +1,15 @@
+LIVRICI — AMELIORATION DU SCOOTER DE MAINTENANCE
+Date : 20/07/2026
+
+- Scooter de livraison entièrement redessiné en SVG vectoriel.
+- Style inspiré d'un scooter urbain réel : carénage rouge, roues détaillées,
+  phare, rétroviseurs, selle, garde-boue et pot d'échappement.
+- Livreur en tenue noire avec casque noir et bande rouge.
+- Grand caisson de livraison rouge avec le logo et le nom Livrici.
+- Animation agrandie et plus fluide sur ordinateur et téléphone.
+- Roues, route, fumée et mouvement du scooter animés.
+- Connexion administrateur et mode maintenance conservés.
+
+Verification :
+- Compilation Vite de production : OK
+- Tests serveur : 44/44 OK

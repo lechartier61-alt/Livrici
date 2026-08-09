@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Livrici conserve son identité claire, même si le téléphone est en mode sombre. -->
+    <meta name="color-scheme" content="only light" />
+    <meta name="theme-color" content="#9b1735" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>Livrici — Livraison locale</title>
+    <meta name="description" content="Commandez dans les restaurants locaux près de chez vous. Livraison rapide, prix transparents." />
+
+    <!-- Preconnect Google Fonts — critique pour éviter le FOUT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!--
+      Bebas Neue  : titres display (poids 400 uniquement — pas de faux gras)
+      Inter       : corps de texte (lisible, accents corrects, fiable partout)
+    -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

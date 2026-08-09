@@ -1,0 +1,15 @@
+[build]
+# IMPORTANT : Railpack/Railway lance deja "npm ci" automatiquement.
+# Ne PAS mettre "npm run build" ici, sinon Railway peut crasher avec :
+# EBUSY: resource busy or locked, rmdir '/app/node_modules/.vite'
+buildCommand = "npm run build"
+
+[deploy]
+# La migration s'exécute une seule fois avant la mise en ligne. Le catalogue
+# réel est ensuite initialisé sans écraser les restaurants déjà personnalisés.
+preDeployCommand = "npm --prefix server run migrate && npm --prefix server run seed:reel -- --missing-only"
+startCommand = "npm start"
+healthcheckPath = "/api/ready"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3

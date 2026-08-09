@@ -1,0 +1,438 @@
+TAP version 13
+# Subtest: la connexion administrateur utilise un défi à deux facteurs
+ok 1 - la connexion administrateur utilise un défi à deux facteurs
+  ---
+  duration_ms: 0.806578
+  type: 'test'
+  ...
+# Subtest: le changement d’e-mail exige une vérification
+ok 2 - le changement d’e-mail exige une vérification
+  ---
+  duration_ms: 0.250262
+  type: 'test'
+  ...
+# Subtest: les variables de production rappellent les protections obligatoires
+ok 3 - les variables de production rappellent les protections obligatoires
+  ---
+  duration_ms: 0.158896
+  type: 'test'
+  ...
+# Subtest: reconnaît une ville avec accents et ponctuation
+ok 4 - reconnaît une ville avec accents et ponctuation
+  ---
+  duration_ms: 1.507931
+  type: 'test'
+  ...
+# Subtest: ne confond pas une ville avec une sous-chaîne
+ok 5 - ne confond pas une ville avec une sous-chaîne
+  ---
+  duration_ms: 0.292194
+  type: 'test'
+  ...
+# Subtest: accepte toute adresse si aucune zone n’est configurée
+ok 6 - accepte toute adresse si aucune zone n’est configurée
+  ---
+  duration_ms: 0.14766
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:256
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/src/routes/restaurants.js
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+#     at packageResolve (node:internal/modules/esm/resolve:768:81)
+#     at moduleResolve (node:internal/modules/esm/resolve:854:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v22.16.0
+# Subtest: test/catalog-menus.test.js
+not ok 3 - test/catalog-menus.test.js
+  ---
+  duration_ms: 28.155462
+  type: 'test'
+  location: '/mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/test/catalog-menus.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: le formulaire restaurant conserve le taux choisi par l’admin
+ok 8 - le formulaire restaurant conserve le taux choisi par l’admin
+  ---
+  duration_ms: 1.2851
+  type: 'test'
+  ...
+# Subtest: calcule et arrondit la commission au centime
+ok 9 - calcule et arrondit la commission au centime
+  ---
+  duration_ms: 0.232826
+  type: 'test'
+  ...
+# Subtest: borne le taux contractuel entre 0 et 50 pour les commandes
+ok 10 - borne le taux contractuel entre 0 et 50 pour les commandes
+  ---
+  duration_ms: 0.102713
+  type: 'test'
+  ...
+# Subtest: un changement de taux ne modifie pas une commission déjà figée
+ok 11 - un changement de taux ne modifie pas une commission déjà figée
+  ---
+  duration_ms: 0.10771
+  type: 'test'
+  ...
+# Subtest: verse 100 % des frais de livraison et 100 % du pourboire
+ok 12 - verse 100 % des frais de livraison et 100 % du pourboire
+  ---
+  duration_ms: 0.674142
+  type: 'test'
+  ...
+# Subtest: arrondit la rémunération livreur au centime
+ok 13 - arrondit la rémunération livreur au centime
+  ---
+  duration_ms: 0.125306
+  type: 'test'
+  ...
+# Subtest: ne crée aucun gain de livraison pour un retrait sans pourboire
+ok 14 - ne crée aucun gain de livraison pour un retrait sans pourboire
+  ---
+  duration_ms: 0.145897
+  type: 'test'
+  ...
+# Subtest: requireDatabaseUrl refuse une configuration sans DATABASE_URL
+ok 15 - requireDatabaseUrl refuse une configuration sans DATABASE_URL
+  ---
+  duration_ms: 0.772919
+  type: 'test'
+  ...
+# Subtest: formatDatabaseError détaille les erreurs réseau groupées
+ok 16 - formatDatabaseError détaille les erreurs réseau groupées
+  ---
+  duration_ms: 0.298844
+  type: 'test'
+  ...
+# Subtest: une erreur SQL permanente ne déclenche pas de nouvelle tentative
+ok 17 - une erreur SQL permanente ne déclenche pas de nouvelle tentative
+  ---
+  duration_ms: 0.118195
+  type: 'test'
+  ...
+# Subtest: calcule une distance GPS cohérente
+ok 18 - calcule une distance GPS cohérente
+  ---
+  duration_ms: 0.663055
+  type: 'test'
+  ...
+# Subtest: refuse la preuve avant dix minutes
+ok 19 - refuse la preuve avant dix minutes
+  ---
+  duration_ms: 0.182701
+  type: 'test'
+  ...
+# Subtest: accepte après le délai si le livreur est resté dans la zone
+ok 20 - accepte après le délai si le livreur est resté dans la zone
+  ---
+  duration_ms: 0.124335
+  type: 'test'
+  ...
+# Subtest: refuse après le délai si le livreur a quitté la zone
+ok 21 - refuse après le délai si le livreur a quitté la zone
+  ---
+  duration_ms: 0.158375
+  type: 'test'
+  ...
+# Subtest: le schéma contient une file d’e-mails transactionnelle
+ok 22 - le schéma contient une file d’e-mails transactionnelle
+  ---
+  duration_ms: 3.345922
+  type: 'test'
+  ...
+# Subtest: GPS livreur: les commandes exposent l’adresse du restaurant pour la navigation avant retrait
+ok 23 - GPS livreur: les commandes exposent l’adresse du restaurant pour la navigation avant retrait
+  ---
+  duration_ms: 1.937509
+  type: 'test'
+  ...
+# Subtest: Vie privée GPS: la simple disponibilité livreur ne demande plus la géolocalisation
+ok 24 - Vie privée GPS: la simple disponibilité livreur ne demande plus la géolocalisation
+  ---
+  duration_ms: 0.257493
+  type: 'test'
+  ...
+# Subtest: Lien de suivi partageable: identité et adresse exacte du client sont retirées
+ok 25 - Lien de suivi partageable: identité et adresse exacte du client sont retirées
+  ---
+  duration_ms: 0.467234
+  type: 'test'
+  ...
+# Subtest: Admin: réinitialiser un mot de passe réactive la connexion par mot de passe
+ok 26 - Admin: réinitialiser un mot de passe réactive la connexion par mot de passe
+  ---
+  duration_ms: 0.895711
+  type: 'test'
+  ...
+# Subtest: Déconnexion/hors-ligne: les anciennes coordonnées de présence sont supprimées
+ok 27 - Déconnexion/hors-ligne: les anciennes coordonnées de présence sont supprimées
+  ---
+  duration_ms: 0.389198
+  type: 'test'
+  ...
+# Subtest: Déploiement: HTML non mis en cache et récupération des chunks Vite obsolètes
+ok 28 - Déploiement: HTML non mis en cache et récupération des chunks Vite obsolètes
+  ---
+  duration_ms: 0.158155
+  type: 'test'
+  ...
+# Subtest: Les exemples de variables ne contiennent pas de secrets Stripe réels
+ok 29 - Les exemples de variables ne contiennent pas de secrets Stripe réels
+  ---
+  duration_ms: 0.326415
+  type: 'test'
+  ...
+# Subtest: Réseau mobile: limite API compatible avec le GPS, sans relâcher les limites auth
+ok 30 - Réseau mobile: limite API compatible avec le GPS, sans relâcher les limites auth
+  ---
+  duration_ms: 0.337672
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:256
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'google-auth-library' imported from /mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/src/services/googleAuth.js
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+#     at packageResolve (node:internal/modules/esm/resolve:768:81)
+#     at moduleResolve (node:internal/modules/esm/resolve:854:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v22.16.0
+# Subtest: test/google-auth.test.js
+not ok 10 - test/google-auth.test.js
+  ---
+  duration_ms: 26.874347
+  type: 'test'
+  location: '/mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/test/google-auth.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: les pages Google Play publiques existent et sont explicites
+ok 32 - les pages Google Play publiques existent et sont explicites
+  ---
+  duration_ms: 4.47534
+  type: 'test'
+  ...
+# Subtest: assetlinks contient l’empreinte Google Play complète
+ok 33 - assetlinks contient l’empreinte Google Play complète
+  ---
+  duration_ms: 1.772875
+  type: 'test'
+  ...
+# Subtest: évalue les horaires dans Europe/Paris même si le serveur est en UTC
+ok 34 - évalue les horaires dans Europe/Paris même si le serveur est en UTC
+  ---
+  duration_ms: 13.604207
+  type: 'test'
+  ...
+# Subtest: gère un créneau qui traverse minuit
+ok 35 - gère un créneau qui traverse minuit
+  ---
+  duration_ms: 0.378763
+  type: 'test'
+  ...
+# Subtest: considère ouvert un restaurant sans horaires historiques
+ok 36 - considère ouvert un restaurant sans horaires historiques
+  ---
+  duration_ms: 1.036941
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:256
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'nodemailer' imported from /mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/src/services/mailer.js
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+#     at packageResolve (node:internal/modules/esm/resolve:768:81)
+#     at moduleResolve (node:internal/modules/esm/resolve:854:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v22.16.0
+# Subtest: test/mailer.test.js
+not ok 13 - test/mailer.test.js
+  ---
+  duration_ms: 42.988364
+  type: 'test'
+  location: '/mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/test/mailer.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: masque l’identité et l’adresse précise avant attribution
+ok 38 - masque l’identité et l’adresse précise avant attribution
+  ---
+  duration_ms: 1.146494
+  type: 'test'
+  ...
+# Subtest: conserve l’adresse exacte seulement après attribution
+ok 39 - conserve l’adresse exacte seulement après attribution
+  ---
+  duration_ms: 0.245224
+  type: 'test'
+  ...
+# Subtest: ne révèle rien lorsqu’une adresse ne contient pas de ville identifiable
+ok 40 - ne révèle rien lorsqu’une adresse ne contient pas de ville identifiable
+  ---
+  duration_ms: 0.115782
+  type: 'test'
+  ...
+# Subtest: les notes restaurant et livreur sont stockées séparément
+ok 41 - les notes restaurant et livreur sont stockées séparément
+  ---
+  duration_ms: 1.493359
+  type: 'test'
+  ...
+# Subtest: le checkout transmet deux notes destinées à des rôles différents
+ok 42 - le checkout transmet deux notes destinées à des rôles différents
+  ---
+  duration_ms: 0.240147
+  type: 'test'
+  ...
+# Subtest: les événements temps réel ne divulguent pas les notes au mauvais rôle
+ok 43 - les événements temps réel ne divulguent pas les notes au mauvais rôle
+  ---
+  duration_ms: 0.138225
+  type: 'test'
+  ...
+# Subtest: recalcule prix, nom et supplément depuis le menu serveur
+ok 44 - recalcule prix, nom et supplément depuis le menu serveur
+  ---
+  duration_ms: 0.860729
+  type: 'test'
+  ...
+# Subtest: accepte id pour les anciens paniers sans rendre le supplément gratuit
+ok 45 - accepte id pour les anciens paniers sans rendre le supplément gratuit
+  ---
+  duration_ms: 0.150543
+  type: 'test'
+  ...
+# Subtest: refuse un groupe inconnu et un choix obligatoire absent
+ok 46 - refuse un groupe inconnu et un choix obligatoire absent
+  ---
+  duration_ms: 0.966646
+  type: 'test'
+  ...
+# Subtest: refuse les produits masqués ou épuisés
+ok 47 - refuse les produits masqués ou épuisés
+  ---
+  duration_ms: 0.26192
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:256
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'nodemailer' imported from /mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/src/services/mailer.js
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+#     at packageResolve (node:internal/modules/esm/resolve:768:81)
+#     at moduleResolve (node:internal/modules/esm/resolve:854:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v22.16.0
+# Subtest: test/release-readiness.test.js
+not ok 17 - test/release-readiness.test.js
+  ---
+  duration_ms: 32.188104
+  type: 'test'
+  location: '/mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/test/release-readiness.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:internal/modules/package_json_reader:256
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/src/routes/restaurants.js
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+#     at packageResolve (node:internal/modules/esm/resolve:768:81)
+#     at moduleResolve (node:internal/modules/esm/resolve:854:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v22.16.0
+# Subtest: test/responsive-media.test.js
+not ok 18 - test/responsive-media.test.js
+  ---
+  duration_ms: 27.38088
+  type: 'test'
+  location: '/mnt/data/Livrici-FINAL-AUDIT-COMPLET-2026-08-07/server/test/responsive-media.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: génère un jeton d’invitation imprévisible et ne conserve qu’un hash
+ok 50 - génère un jeton d’invitation imprévisible et ne conserve qu’un hash
+  ---
+  duration_ms: 1.399239
+  type: 'test'
+  ...
+# Subtest: les invitations sont valables sept jours et à usage unique
+ok 51 - les invitations sont valables sept jours et à usage unique
+  ---
+  duration_ms: 0.249871
+  type: 'test'
+  ...
+# Subtest: sépare les webhooks plateforme et comptes connectés
+ok 52 - sépare les webhooks plateforme et comptes connectés
+  ---
+  duration_ms: 3.195799
+  type: 'test'
+  ...
+# Subtest: les virements sont liés à la charge et les reversals sont gérés
+ok 53 - les virements sont liés à la charge et les reversals sont gérés
+  ---
+  duration_ms: 1.409595
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 48
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 294.407424

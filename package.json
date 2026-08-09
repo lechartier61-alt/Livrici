@@ -1,0 +1,31 @@
+{
+  "name": "livrici",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "npm --prefix server test",
+    "email:test": "npm --prefix server run email:test",
+    "preview": "vite preview",
+    "start": "npm --prefix server start",
+    "postinstall": "npm --prefix server ci --omit=dev --no-audit --no-fund --registry=https://registry.npmjs.org/",
+    "release:check": "npm --prefix server run release:check",
+    "accounts:test:create": "npm --prefix server run accounts:test:create"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.3",
+    "vite": "^8.1.5"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

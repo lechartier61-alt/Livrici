@@ -1,0 +1,63 @@
+COMMANDES GIT BASH — PUSH FORCÉ VERS GITHUB
+============================================
+
+Dépôt cible :
+https://github.com/lechartier61-alt/Livrici.git
+
+ATTENTION
+---------
+Un push forcé peut REMPLACER l'historique et les fichiers déjà présents sur GitHub.
+Utilise ces commandes seulement si tu veux envoyer CE dossier comme version principale du dépôt.
+
+ÉTAPE 1 — Ouvre Git Bash dans le dossier du projet
+--------------------------------------------------
+Si le projet est sur ton Bureau, exemple :
+
+cd /c/Users/TON_NOM/Desktop/livrici-RAILWAY-COMPLET_1
+
+Remplace TON_NOM et le nom du dossier si besoin.
+
+ÉTAPE 2 — Prépare Git
+---------------------
+Copie-colle ces commandes dans Git Bash :
+
+git init
+git checkout -B main
+git add .
+git commit -m "Push force Livrici vers LRST-Panel369" || echo "Aucun nouveau changement à committer"
+
+ÉTAPE 3 — Configure le dépôt GitHub
+-----------------------------------
+
+git remote remove origin 2>/dev/null || true
+git remote add origin https://github.com/lechartier61-alt/Livrici.git
+
+ÉTAPE 4 — Push forcé sécurisé
+-----------------------------
+Méthode conseillée :
+
+git push -u origin main --force-with-lease
+
+Si GitHub refuse encore et que tu veux vraiment écraser le dépôt distant :
+
+git push -u origin main --force
+
+IMPORTANT — Authentification GitHub
+-----------------------------------
+Si Git Bash demande un mot de passe, n'utilise pas le mot de passe GitHub.
+Utilise un Personal Access Token GitHub.
+
+IMPORTANT — Secrets
+-------------------
+Ne pousse jamais de fichier .env contenant de vrais mots de passe, clés Stripe, SMTP,
+DATABASE_URL ou JWT_SECRET.
+Le projet contient seulement des fichiers .env.example, c'est bon.
+
+
+CORRECTION SI LA FENÊTRE SE FERME APRÈS "OUI"
+---------------------------------------------
+Utilise plutôt :
+- Windows : double-clique sur LANCER_PUSH_FORCE_WINDOWS.bat
+- Git Bash : bash push_force_github_SANS_CRASH.sh
+
+Cette version garde la fenêtre ouverte et écrit push_force_log.txt.

@@ -1,0 +1,32 @@
+PUSH FORCE GITHUB — VERSION SANS CRASH
+=======================================
+
+Dépôt cible :
+https://github.com/lechartier61-alt/Livrici.git
+
+Cette version corrige le crash après le "oui" :
+- accepte oui, OUI, o ou O
+- ne ferme pas la fenêtre à la première erreur
+- crée un fichier push_force_log.txt avec l'erreur complète
+- configure automatiquement user.name et user.email si Git les demande
+- configure origin avec le bon dépôt
+
+MÉTHODE WINDOWS SIMPLE
+----------------------
+1. Dézippe ce dossier.
+2. Double-clique sur : LANCER_PUSH_FORCE_WINDOWS.bat
+3. Tape : oui
+4. Si GitHub demande l'identification :
+   - Username : ton pseudo GitHub
+   - Password : un Personal Access Token GitHub, pas ton mot de passe normal
+
+MÉTHODE GIT BASH
+----------------
+Ouvre Git Bash dans ce dossier puis lance :
+
+bash push_force_github_SANS_CRASH.sh
+
+SI ÇA ÉCHOUE ENCORE
+-------------------
+Envoie-moi le contenu du fichier : push_force_log.txt
+ou copie-colle les 10 dernières lignes affichées.

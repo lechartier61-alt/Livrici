@@ -1,0 +1,9 @@
+LIVRICI — UX PREMIUM COMPLET
+
+1. Décompresse ce ZIP dans le dossier de ton projet GitHub.
+2. Vérifie que Railway est toujours relié à la branche main.
+3. Sous Windows, double-clique sur PUSH-UX-PREMIUM-GITHUB.bat.
+4. Attends le redéploiement Railway.
+5. Teste d’abord Stripe en mode test.
+
+Important : la base PostgreSQL ajoute automatiquement les colonnes restaurant_note et courier_note au démarrage.
